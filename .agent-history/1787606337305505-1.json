@@ -1,0 +1,17 @@
+{
+  "id": "1787606337305505-1",
+  "title": "New chat",
+  "updatedAt": "2026-08-24T23:18:57.313719",
+  "messages": [
+    {
+      "id": "1787606337313561-2",
+      "role": "assistant",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "⚠ No local model selected. Open Agent Settings → Local to download or import a .gguf model."
+        }
+      ]
+    }
+  ]
+}
