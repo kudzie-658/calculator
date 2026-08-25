@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - "-std=c++17"
+    - "-Wall"
+    - "-Wextra"
+Diagnostics:
+  ClangTidy:
+    Add: ["modernize*", "readability*", "performance*"]
