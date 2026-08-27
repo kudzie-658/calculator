@@ -3,8 +3,6 @@
 #include <string>
 #include <utility>
 
-// Your declarations here
-
 class Calculator {
 private:
   std::string m_expression;
